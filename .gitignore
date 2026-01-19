@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.h5ad
+!data/pbmc3k_raw.h5ad
+.streamlit/
